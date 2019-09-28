@@ -6,7 +6,7 @@ Parameters are transmitted via Request Payload at JSON format.
 
 ```json
 {
-  "title"        :"<Topic title>,
+  "title"        : <Topic title>,
   "description"  : <Topic description>
 }
 ```
