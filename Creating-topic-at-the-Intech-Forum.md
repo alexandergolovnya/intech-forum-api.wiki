@@ -15,7 +15,7 @@ Where:
 Example of the request of creation a topic:
 ```json
 {
-	"title": "Topic title",
-	"description": "Topic description"
+  "title": "Topic title",
+  "description": "Topic description"
 }
 ```
